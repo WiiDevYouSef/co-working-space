@@ -18,8 +18,13 @@ class Booking extends Model
         'space_id',
         'start_time',
         'end_time',
-        // 'total_price',
-        // 'status',
+        'total_price',
+        'status',
+    ];
+
+    protected $casts = [
+        'start_time' => 'datetime',
+        'end_time' => 'datetime',
     ];
 
     public function user(): BelongsTo
